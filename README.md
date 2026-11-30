@@ -4,10 +4,11 @@ Visor 3D del consumo mensual de agua por parcela, en m³ facturados. Es una sola
 
 ## Uso
 
-- Arrastra el gráfico para girarlo.
-- Pellizca con el trackpad o usa el control Zoom para acercar.
-- Toca un mes o una parcela en los ejes para destacarla, y una columna para ver su valor.
-- El botón de la esquina abre el gráfico en pantalla completa.
+- Arrastra para girar en 3D: horizontal da la vuelta completa, vertical inclina desde el frente hasta la vista cenital. Con el gráfico enfocado, las flechas también lo giran.
+- Pellizca con el trackpad o usa el control Zoom para acercar hacia el cursor; desliza con dos dedos para mover el gráfico.
+- Toca un mes o una parcela en los ejes para abrir sus valores en una ventana flotante que puedes arrastrar; ciérrala con × o Escape.
+- Pasa el puntero sobre una columna para ver su valor abajo a la izquierda.
+- El botón «i» abre la leyenda y las notas sobre los datos. Los otros botones restablecen la vista y activan la pantalla completa.
 
 ## Local
 
