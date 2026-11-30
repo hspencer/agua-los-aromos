@@ -164,7 +164,7 @@ function importCSV(text){
 const feedStatus=document.querySelector("#feed-status");
 if(location.protocol==="http:"||location.protocol==="https:"){
  const isLocal=location.hostname==="127.0.0.1"||location.hostname==="localhost";
- const feed=location.hostname==="hspencer.github.io"&&location.pathname.startsWith("/agua-los-aromos/")?"https://raw.githubusercontent.com/hspencer/agua-los-aromos/main/consumo.csv":"./consumo.csv";
+ const feed=!isLocal&&location.pathname.startsWith("/agua-los-aromos/")?"https://raw.githubusercontent.com/hspencer/agua-los-aromos/main/consumo.csv":"./consumo.csv";
  let last="",running=false;
  async function refreshFeed(){
   if(running)return;running=true;
